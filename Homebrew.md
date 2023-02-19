@@ -1,0 +1,3 @@
+- Homebrew 3.0.0 以降はARM に対応している
+  - arm 版は `/opt/homebrew`
+  - intel 版は　 `/usr/local` にインストールされる
