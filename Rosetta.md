@@ -15,3 +15,9 @@
   - Rosetta を使用していると `uname -m` で `x86_64` と表示される
 
 ![image](https://user-images.githubusercontent.com/19812756/219925598-3c1daf5c-cee3-4462-99e4-2bf539537e7f.png)
+
+### アーキテクチャの確認
+```
+$ uname -a
+Darwin macmini.local 21.6.0 Darwin Kernel Version 21.6.0: Mon Aug 22 20:20:05 PDT 2022; root:xnu-8020.140.49~2/RELEASE_ARM64_T8101 x86_64
+```
