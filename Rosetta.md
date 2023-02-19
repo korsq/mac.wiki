@@ -21,3 +21,8 @@
 $ uname -a
 Darwin macmini.local 21.6.0 Darwin Kernel Version 21.6.0: Mon Aug 22 20:20:05 PDT 2022; root:xnu-8020.140.49~2/RELEASE_ARM64_T8101 x86_64
 ```
+
+### アプリーケーション
+
+- Terminal が 「Rosettaを使用して開く」になっていても、例えば VSCode のようにターミナルを使用するアプリーケーションでもチェックボックスを入れておく必要がある
+  - Terminal では動作するのに、VSCode のターミナルでは動作しない、というような問題が生じる場合がある。どちらかに使用しておくこと
