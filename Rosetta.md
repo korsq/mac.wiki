@@ -11,3 +11,7 @@
 
 - アプリーケーションは arm64 に対応しつつあるが、中には Intel アーキテクチャにしか対応していないものが依然としてある
   - そのときに、x86_64 から arm64 へバイナリを変換してくれるものが「Rosetta2」である 
+- ターミナルを Rosetta2 を使いながら開くときは、ターミナル.app の情報を見るから「Rosettaを使用して開く」のチェックボックスをつける
+  - Rosetta を使用していると `uname -m` で `x86_64` と表示される
+
+![image](https://user-images.githubusercontent.com/19812756/219925598-3c1daf5c-cee3-4462-99e4-2bf539537e7f.png)
